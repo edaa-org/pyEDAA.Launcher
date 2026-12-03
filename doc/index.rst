@@ -1,5 +1,3 @@
-.. include:: shields.inc
-
 .. image:: _static/logo.svg
    :height: 90 px
    :align: center
@@ -13,19 +11,15 @@
 
    \part{Introduction}
 
-.. only:: html
+.. shields::
+   :github:        edaa-org/pyEDAA.Launcher
+   :codacy:        83936550d5094383bb89bb117c0abbfe
+   :gitter:        hdl/community
+   :github-action: Pipeline.yml
+   :documentation: github-pages
 
-   |  |SHIELD:svg:Launcher-github| |SHIELD:svg:Launcher-ghp-doc| |SHIELD:svg:Launcher-gitter|
-   |  |SHIELD:svg:Launcher-gha-test| |SHIELD:svg:Launcher-codacy-quality|
-
-.. Disabled shields: |SHIELD:svg:Launcher-src-license| |SHIELD:svg:Launcher-doc-license| |SHIELD:svg:Launcher-pypi-tag| |SHIELD:svg:Launcher-pypi-status| |SHIELD:svg:Launcher-pypi-python| |SHIELD:svg:Launcher-lib-status| |SHIELD:svg:Launcher-codacy-coverage| |SHIELD:svg:Launcher-codecov-coverage| |SHIELD:svg:Launcher-lib-dep| |SHIELD:svg:Launcher-req-status| |SHIELD:svg:Launcher-lib-rank|
-
-.. only:: latex
-
-   |SHIELD:png:Launcher-github| |SHIELD:png:Launcher-ghp-doc| |SHIELD:png:Launcher-gitter|
-   |SHIELD:png:Launcher-gha-test| |SHIELD:png:Launcher-codacy-quality|
-
-.. Disabled shields: |SHIELD:png:Launcher-src-license| |SHIELD:png:Launcher-doc-license| |SHIELD:png:Launcher-pypi-tag| |SHIELD:png:Launcher-pypi-status| |SHIELD:png:Launcher-pypi-python| |SHIELD:png:Launcher-lib-status| |SHIELD:png:Launcher-codacy-coverage| |SHIELD:png:Launcher-codecov-coverage| |SHIELD:png:Launcher-lib-dep| |SHIELD:png:Launcher-req-status| |SHIELD:png:Launcher-lib-rank|
+   github, ghp-doc, gitter
+   github-action, codacy-quality
 
 The pyEDAA.Launcher Documentation
 #################################
@@ -170,8 +164,7 @@ The accompanying documentation is licensed under :ref:`Creative Commons - Attrib
    Python Class Reference <pyEDAA.Launcher/pyEDAA.Launcher>
    unittests/index
    coverage/index
-   CodeCoverage
-   Doc. Coverage Report <DocCoverage>
+   Doc. Coverage Report <doccoverage/index>
    Static Type Check Report ➚ <typing/index>
 
 .. Coverage Report ➚ <coverage/index>
